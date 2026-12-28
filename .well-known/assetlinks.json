@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.swiftyproductions.companion",
+    "sha256_cert_fingerprints": ["97:F2:9E:B4:73:17:2B:7E:3A:7D:31:E3:64:5E:78:3E:56:7A:7E:56:72:7B:20:2E:F5:2F:07:8C:20:CE:B1:5F"]
+  }
+}]
